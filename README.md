@@ -21,24 +21,24 @@ if __name__ == "__main__":
 ```
 
 <p>
-  <strong>Ingeniero Informático y próximo estudiante del Doble Máster en Ingeniería Informática e Inteligencia Artificial Aplicada</strong>, con interés por el desarrollo de software, la inteligencia artificial y la creación de soluciones tecnológicas que generen un impacto real.
+  <strong>Ingeniero Informático y estudiante del Doble Máster en Ingeniería Informática e Inteligencia Artificial Aplicada en la Universidad Carlos III de Madrid (UC3M)</strong>, actualmente trabajando como Junior Developer en Smartvel Ingeniería. Mi perfil combina el desarrollo de software con un interés especial por la inteligencia artificial, el aprendizaje automático y la aplicación de estas tecnologías a problemas reales.
 </p>
 <p>
-  Mi objetivo profesional es seguir creciendo en el sector tecnológico participando en proyectos innovadores donde pueda aportar valor, aprender de grandes profesionales y continuar desarrollando mis conocimientos y habilidades. Busco construir una carrera basada en el aprendizaje continuo, la responsabilidad, el trabajo en equipo y el equilibrio entre el crecimiento profesional y personal.
+  Mi objetivo profesional es orientar mi carrera hacia la inteligencia artificial, participando en el diseño y desarrollo de soluciones inteligentes que integren investigación, ingeniería de software y aplicación práctica. Me interesa especialmente el aprendizaje automático, la visión por computador, la ciencia de datos y el desarrollo de sistemas basados en IA.
 </p>
 <p>
-  La confianza y el apoyo que he recibido durante mi formación son una de mis mayores motivaciones. Por ello, afronto cada nuevo reto con esfuerzo, disciplina y compromiso, convencido de que la mejora constante es el camino para alcanzar cualquier objetivo.
+  Me motiva afrontar retos tecnológicos, explorar nuevas herramientas y transformar ideas en soluciones funcionales. Busco seguir creciendo como ingeniero, combinando una sólida formación técnica, capacidad de aprendizaje y experiencia en proyectos reales, sin perder de vista la importancia del trabajo en equipo y la mejora continua.
 </p>
 
 # :wrench: Aptitudes
 
 <table border="0" width="100%">
   <tr>
-    <th align="center" width="50%">Lenguajes de programación</th>
-    <th align="center" width="50%">Backend, APIs y comunicaciones</th>
+    <th align="center" width="50%">Lenguajes de backend y sistemas</th>
+    <th align="center" width="50%">APIs y comunicaciones</th>
   </tr>
   <tr>
-    <td align="center"><img src="https://go-skill-icons.vercel.app/api/icons?i=py,c,cpp,js,kotlin&theme=dark" /></td>
+    <td align="center"><img src="https://go-skill-icons.vercel.app/api/icons?i=py,c,cpp&theme=dark" /></td>
     <td align="center"><img src="https://go-skill-icons.vercel.app/api/icons?i=flask,express,nodejs,api,socketio,eclipse&theme=dark" /></td>
   </tr>
   <tr>
@@ -46,7 +46,7 @@ if __name__ == "__main__":
     <th align="center">Diseño UI/UX</th>
   </tr>
   <tr>
-    <td align="center"><img src="https://go-skill-icons.vercel.app/api/icons?i=react,vite,html,css,jquery,chartjs&theme=dark" /></td>
+    <td align="center"><img src="https://go-skill-icons.vercel.app/api/icons?i=js,ts,react,vite,html,css,jquery,chartjs&theme=dark" /></td>
     <td align="center"><img src="https://go-skill-icons.vercel.app/api/icons?i=figma,miro&theme=dark" /></td>
   </tr>
   <tr>
@@ -112,9 +112,16 @@ if __name__ == "__main__":
 
 <table>
   <tr>
-  <th align="center" />Proyectos
+    <th align="center">Proyectos</th>
     <th>Descripción</th>
     <th>Tecnologías aplicadas</th>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/JRosales04/gomad-modc-2026.git">gomad-modc-2026</a></td>
+    <td>Prototipo desarrollado para el MAD Open Data Challenge 2026 que recomienda destinos y rutas para caminar, correr o practicar deporte en los 179 municipios de la Comunidad de Madrid, combinando datos abiertos con preferencias personales, zonas verdes, calidad del aire y meteorología. Getafe se utilizó como municipio piloto.</td>
+    <td align="center">
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=py,ts,docker,css&theme=dark&titles=true" />
+    </td>
   </tr>
   <tr>
     <td align="center"><a href="https://github.com/JRosales04/myhomie-app.git">myhomie-app</a></td>
@@ -131,17 +138,10 @@ if __name__ == "__main__":
     </td>
   </tr>
   <tr>
-    <tr>
     <td align="center"><a href=https://github.com/JRosales04/employee-attrition-prediction.git>employee-attrition-prediction</a></td>
     <td>Modelo de predicción de abandono de empleados de una empresa en base a estadísticas y atributos de éstos.</td>
     <td align="center">
       <img src="https://go-skill-icons.vercel.app/api/icons?i=python,jupyter,sklearn,numpy,pandas,matplotlib&theme=dark&titles=true&perline=3" />
-    </td>
-  </tr>
-    <td align="center"><a href=https://github.com/JRosales04/p2p-dss.git>p2p-dss</a></td>
-    <td>Arquitectura P2P entre clientes de Python y servidor de C para el servicio de distribución de ficheros; ampliación con servicios web y servidor RPC.</td>
-    <td align="center">
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=c,python,bash,cmake&theme=dark&titles=true" />
     </td>
   </tr>
 </table>
@@ -159,12 +159,7 @@ if __name__ == "__main__":
 # :chart_with_upwards_trend: Estadísticas
 
 <p>
-  Pongo a prueba mis habilidades en <a href="https://leetcode.com/u/jrosales04/">Leetcode</a> y registro mi actividad diaria de código con <a href="https://wakatime.com/@JRosales04">WakaTime</a>:
-</p>
-
-<p align="center">
-  <img src="https://leetcard.jacoblin.cool/JRosales04?theme=dark&font=Noto%20Sans%20Chakma&ext=heatmap&border=0"
-       alt="Leetcode stats" width="380" />
+  Registro mi actividad diaria de código con <a href="https://wakatime.com/@JRosales04">WakaTime</a>:
 </p>
 
 <p align="center">
@@ -194,12 +189,22 @@ if __name__ == "__main__":
   </a>
 </p>
 
+<p>
+  A continuación, puedes consultar un resumen de mi actividad y presencia en GitHub:
+</p>
+
 <p align="center">
   <a href="https://github.com/JRosales04/JRosales04" target="_blank"><img src="https://img.shields.io/github/last-commit/JRosales04/JRosales04?label=last%20commit&style=flat-square&color=6CE086&labelColor=0d1117" alt="Último commit" height="28" /></a><a href="https://github.com/JRosales04/JRosales04" target="_blank"><img src="https://api.visitorbadge.io/api/VisitorHit?user=JRosales04&repo=JRosales04&label=Visitors%20Count&labelColor=0d1117&countColor=6CE086&style=flat-square" alt="Visitantes" height="28" /></a><a href="https://github.com/JRosales04" target="_blank"><img src="https://img.shields.io/github/followers/JRosales04?label=followers&style=flat-square&color=6CE086&labelColor=0d1117" alt="Seguidores" height="28" /></a><a href="https://github.com/JRosales04/JRosales04" target="_blank"><img src="https://img.shields.io/github/stars/JRosales04/JRosales04?label=stars&style=flat-square&color=6CE086&labelColor=0d1117" alt="Estrellas" height="28" /></a>
 </p>
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JRosales04&theme=dark" style="height: 150px;"/>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img src=".github/assets/trophy.svg" alt="GitHub Profile Trophy" />
+  </a>
 </p>
 
 # :mailbox: ¡Pongámonos en contacto!

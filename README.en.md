@@ -11,7 +11,7 @@ class Javier:
         self.name = "Javier"
         self.surname = "Rosales Lozano"
         self.role = "Computer Engineer"
-        self.year = 4
+        self.position = "Junior Developer"
         self.residence = "Madrid"
     def __str__(self):
         return f"{self.name} - {self.role}"

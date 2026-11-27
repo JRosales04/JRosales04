@@ -69,7 +69,6 @@ if __name__ == "__main__":
       <img src="https://go-skill-icons.vercel.app/api/icons?i=html&theme=dark" alt="HTML" title="HTML" width="48" height="48" style="margin-right:4px" />
       <img src="https://go-skill-icons.vercel.app/api/icons?i=css&theme=dark" alt="CSS" title="CSS" width="48" height="48" style="margin-right:4px" />
       <img src="https://go-skill-icons.vercel.app/api/icons?i=jquery&theme=dark" alt="jQuery" title="jQuery" width="48" height="48" style="margin-right:4px" />
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=chartjs&theme=dark" alt="Chart.js" title="Chart.js" width="48" height="48" />
     </td>
     <td align="center">
       <img src="https://go-skill-icons.vercel.app/api/icons?i=figma&theme=dark" alt="Figma" title="Figma" width="48" height="48" style="margin-right:4px" />
@@ -157,8 +156,8 @@ if __name__ == "__main__":
   </tr>
   <tr>
     <td align="center">
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=wireshark&theme=dark" alt="Wireshark" title="Wireshark: network protocol and traffic analysis" width="48" height="48" style="margin-right:4px" />
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=sonarqube&theme=dark" alt="SonarQube" title="SonarQube: static code quality and security analysis" width="48" height="48" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=wireshark&theme=dark" alt="Wireshark" title="Wireshark" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=sonarqube&theme=dark" alt="SonarQube" title="SonarQube" width="48" height="48" />
     </td>
   </tr>
 </table>

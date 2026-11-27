@@ -20,6 +20,10 @@ if __name__ == "__main__":
     me = Javier()
 ```
 
+<p align="center">
+  <img src="assets/about-badges-en.svg" alt="Junior Developer, Computer Engineer, Software Development, AI and Machine Learning, UC3M, Full-Stack and Continuous Learning" />
+</p>
+
 <p>
   <strong>Computer Engineer and student of the Double Master's Degree in Computer Engineering and Applied Artificial Intelligence at Universidad Carlos III de Madrid (UC3M)</strong>, currently working as a Junior Developer at Smartvel Ingeniería. My profile combines software development with a particular interest in artificial intelligence, machine learning, and applying these technologies to real-world problems.
 </p>

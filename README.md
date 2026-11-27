@@ -20,6 +20,10 @@ if __name__ == "__main__":
     me = Javier()
 ```
 
+<p align="center">
+  <img src="assets/about-badges-es.svg" alt="Desarrollador Junior, Ingeniero Informático, Desarrollo de Software, IA y Aprendizaje Automático, UC3M, Desarrollo Full-Stack y Aprendizaje Continuo" />
+</p>
+
 <p>
   <strong>Ingeniero Informático y estudiante del Doble Máster en Ingeniería Informática e Inteligencia Artificial Aplicada en la Universidad Carlos III de Madrid (UC3M)</strong>, actualmente trabajando como Junior Developer en Smartvel Ingeniería. Mi perfil combina el desarrollo de software con un interés especial por la inteligencia artificial, el aprendizaje automático y la aplicación de estas tecnologías a problemas reales.
 </p>

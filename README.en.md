@@ -42,56 +42,123 @@ if __name__ == "__main__":
     <th align="center" width="50%">APIs & Communications</th>
   </tr>
   <tr>
-    <td align="center"><img src="https://go-skill-icons.vercel.app/api/icons?i=py,c,cpp&theme=dark&titles=true" /></td>
-    <td align="center"><img src="https://go-skill-icons.vercel.app/api/icons?i=flask,express,nodejs,api,socketio,eclipse&theme=dark&titles=true" /></td>
+    <td align="center">
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=py&theme=dark" alt="Python" title="Python" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=c&theme=dark" alt="C" title="C" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=cpp&theme=dark" alt="C++" title="C++" width="48" height="48" />
+    </td>
+    <td align="center">
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=flask&theme=dark" alt="Flask" title="Flask" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=express&theme=dark" alt="Express" title="Express" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=nodejs&theme=dark" alt="Node.js" title="Node.js" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=api&theme=dark" alt="API" title="API" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=socketio&theme=dark" alt="Socket.IO" title="Socket.IO" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=eclipse&theme=dark" alt="Eclipse" title="Eclipse" width="48" height="48" />
+    </td>
   </tr>
   <tr>
     <th align="center">Web Development & Frontend</th>
     <th align="center">UI/UX Design</th>
   </tr>
   <tr>
-    <td align="center"><img src="https://go-skill-icons.vercel.app/api/icons?i=js,ts,react,vite,html,css,jquery,chartjs&theme=dark&titles=true" /></td>
-    <td align="center"><img src="https://go-skill-icons.vercel.app/api/icons?i=figma,miro&theme=dark&titles=true" /></td>
+    <td align="center">
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=js&theme=dark" alt="JavaScript" title="JavaScript" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=ts&theme=dark" alt="TypeScript" title="TypeScript" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=react&theme=dark" alt="React" title="React" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=vite&theme=dark" alt="Vite" title="Vite" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=html&theme=dark" alt="HTML" title="HTML" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=css&theme=dark" alt="CSS" title="CSS" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=jquery&theme=dark" alt="jQuery" title="jQuery" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=chartjs&theme=dark" alt="Chart.js" title="Chart.js" width="48" height="48" />
+    </td>
+    <td align="center">
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=figma&theme=dark" alt="Figma" title="Figma" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=miro&theme=dark" alt="Miro" title="Miro" width="48" height="48" />
+    </td>
   </tr>
   <tr>
     <th align="center">Databases</th>
     <th align="center">Artificial Intelligence & Data Science</th>
   </tr>
   <tr>
-    <td align="center"><img src="https://go-skill-icons.vercel.app/api/icons?i=mariadb,mysql,plsql,mongodb,cassandra&theme=dark&titles=true" /></td>
-    <td align="center"><img src="https://go-skill-icons.vercel.app/api/icons?i=tensorflow,opencv,sklearn,numpy,pandas,matplotlib&theme=dark&titles=true" /></td>
+    <td align="center">
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=mariadb&theme=dark" alt="MariaDB" title="MariaDB" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=mysql&theme=dark" alt="MySQL" title="MySQL" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=plsql&theme=dark" alt="PL/SQL" title="PL/SQL" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=mongodb&theme=dark" alt="MongoDB" title="MongoDB" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=cassandra&theme=dark" alt="Cassandra" title="Cassandra" width="48" height="48" />
+    </td>
+    <td align="center">
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=tensorflow&theme=dark" alt="TensorFlow" title="TensorFlow" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=opencv&theme=dark" alt="OpenCV" title="OpenCV" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=sklearn&theme=dark" alt="Scikit-learn" title="Scikit-learn" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=numpy&theme=dark" alt="NumPy" title="NumPy" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=pandas&theme=dark" alt="Pandas" title="Pandas" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=matplotlib&theme=dark" alt="Matplotlib" title="Matplotlib" width="48" height="48" />
+    </td>
   </tr>
   <tr>
     <th align="center">Infrastructure & Systems</th>
     <th align="center">Version Control</th>
   </tr>
   <tr>
-    <td align="center"><img src="https://go-skill-icons.vercel.app/api/icons?i=docker,cmake,powershell,vim,npm&theme=dark&titles=true" /></td>
-    <td align="center"><img src="https://go-skill-icons.vercel.app/api/icons?i=git,github,bitbucket&theme=dark&titles=true" /></td>
+    <td align="center">
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=docker&theme=dark" alt="Docker" title="Docker" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=cmake&theme=dark" alt="CMake" title="CMake" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=powershell&theme=dark" alt="PowerShell" title="PowerShell" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=vim&theme=dark" alt="Vim" title="Vim" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=npm&theme=dark" alt="npm" title="npm" width="48" height="48" />
+    </td>
+    <td align="center">
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=git&theme=dark" alt="Git" title="Git" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=github&theme=dark" alt="GitHub" title="GitHub" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=bitbucket&theme=dark" alt="Bitbucket" title="Bitbucket" width="48" height="48" />
+    </td>
   </tr>
   <tr>
     <th align="center">Development Environments</th>
     <th align="center">Data Analysis</th>
   </tr>
   <tr>
-    <td align="center"><img src="https://go-skill-icons.vercel.app/api/icons?i=vscode,pycharm,clion,idea,replit&theme=dark&titles=true" /></td>
-    <td align="center"><img src="https://go-skill-icons.vercel.app/api/icons?i=jupyter,excel,r&theme=dark&titles=true" /></td>
+    <td align="center">
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=vscode&theme=dark" alt="Visual Studio Code" title="Visual Studio Code" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=pycharm&theme=dark" alt="PyCharm" title="PyCharm" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=clion&theme=dark" alt="CLion" title="CLion" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=idea&theme=dark" alt="IntelliJ IDEA" title="IntelliJ IDEA" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=replit&theme=dark" alt="Replit" title="Replit" width="48" height="48" />
+    </td>
+    <td align="center">
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=jupyter&theme=dark" alt="Jupyter" title="Jupyter" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=excel&theme=dark" alt="Microsoft Excel" title="Microsoft Excel" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=r&theme=dark" alt="R" title="R" width="48" height="48" />
+    </td>
   </tr>
    <tr>
     <th align="center">Operating Systems</th>
     <th align="center">Testing & QA</th>
   </tr>
   <tr>
-    <td align="center"><img src="https://go-skill-icons.vercel.app/api/icons?i=windows,linux,ubuntu,kali,raspberrypi&theme=dark&titles=true" /></td>
-    <td align="center"><img src="https://go-skill-icons.vercel.app/api/icons?i=jest,pytest,postman,jira&theme=dark&titles=true" /></td>
+    <td align="center">
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=windows&theme=dark" alt="Windows" title="Windows" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=linux&theme=dark" alt="Linux" title="Linux" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=ubuntu&theme=dark" alt="Ubuntu" title="Ubuntu" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=kali&theme=dark" alt="Kali Linux" title="Kali Linux" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=raspberrypi&theme=dark" alt="Raspberry Pi" title="Raspberry Pi" width="48" height="48" />
+    </td>
+    <td align="center">
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=jest&theme=dark" alt="Jest" title="Jest" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=pytest&theme=dark" alt="pytest" title="pytest" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=postman&theme=dark" alt="Postman" title="Postman" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=jira&theme=dark" alt="Jira" title="Jira" width="48" height="48" />
+    </td>
   </tr>
   <tr>
     <th align="center">Cybersecurity</th>
   </tr>
   <tr>
     <td align="center">
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=wireshark&theme=dark" alt="Wireshark" title="Wireshark: network protocol and traffic analysis" />
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=sonarqube&theme=dark" alt="SonarQube" title="SonarQube: static code quality and security analysis" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=wireshark&theme=dark" alt="Wireshark" title="Wireshark: network protocol and traffic analysis" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=sonarqube&theme=dark" alt="SonarQube" title="SonarQube: static code quality and security analysis" width="48" height="48" />
     </td>
   </tr>
 </table>
@@ -133,48 +200,48 @@ if __name__ == "__main__":
     <td align="center"><a href="https://github.com/JRosales04/gomad-modc-2026.git">gomad-modc-2026</a></td>
     <td>Prototype developed for the MAD Open Data Challenge 2026, recommending destinations and routes for walking, running, and sports across the Community of Madrid's 179 municipalities. It combines open data with personal preferences, green spaces, air quality, and weather; Getafe served as the pilot municipality.</td>
     <td align="center">
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=py&theme=dark" alt="Python" title="Python" />
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=ts&theme=dark" alt="TypeScript" title="TypeScript" />
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=docker&theme=dark" alt="Docker" title="Docker" />
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=css&theme=dark" alt="CSS" title="CSS" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=py&theme=dark" alt="Python" title="Python" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=ts&theme=dark" alt="TypeScript" title="TypeScript" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=docker&theme=dark" alt="Docker" title="Docker" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=css&theme=dark" alt="CSS" title="CSS" width="48" height="48" />
     </td>
   </tr>
   <tr>
     <td align="center"><a href="https://github.com/JRosales04/myhomie-app.git">myhomie-app</a></td>
     <td>Creation of an interactive system controlled via mobile phone gestures, designed to manage home automation.</td>
     <td align="center">
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=js&theme=dark" alt="JavaScript" title="JavaScript" />
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=html&theme=dark" alt="HTML" title="HTML" />
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=css&theme=dark" alt="CSS" title="CSS" />
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=jquery&theme=dark" alt="jQuery" title="jQuery" />
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=nodejs&theme=dark" alt="Node.js" title="Node.js" /><br>
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=expressjs&theme=dark" alt="Express.js" title="Express.js" />
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=socketio&theme=dark" alt="Socket.IO" title="Socket.IO" />
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=chartjs&theme=dark" alt="Chart.js" title="Chart.js" />
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=api&theme=dark" alt="API" title="API" />
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=miro&theme=dark" alt="Miro" title="Miro" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=js&theme=dark" alt="JavaScript" title="JavaScript" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=html&theme=dark" alt="HTML" title="HTML" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=css&theme=dark" alt="CSS" title="CSS" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=jquery&theme=dark" alt="jQuery" title="jQuery" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=nodejs&theme=dark" alt="Node.js" title="Node.js" width="48" height="48" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=expressjs&theme=dark" alt="Express.js" title="Express.js" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=socketio&theme=dark" alt="Socket.IO" title="Socket.IO" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=chartjs&theme=dark" alt="Chart.js" title="Chart.js" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=api&theme=dark" alt="API" title="API" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=miro&theme=dark" alt="Miro" title="Miro" width="48" height="48" />
     </td>
   </tr>
   <tr>
     <td align="center"><a href=https://github.com/JRosales04/mydiary-crypto>mydiary-crypto</a></td>
     <td>Development of a user registration/authentication system with encrypted personal notes, featuring an advanced Tkinter interface.</td>
     <td align="center">
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=python&theme=dark" alt="Python" title="Python" />
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=json&theme=dark" alt="JSON" title="JSON" />
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=linux&theme=dark" alt="Linux" title="Linux" />
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=ubuntu&theme=dark" alt="Ubuntu" title="Ubuntu" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=python&theme=dark" alt="Python" title="Python" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=json&theme=dark" alt="JSON" title="JSON" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=linux&theme=dark" alt="Linux" title="Linux" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=ubuntu&theme=dark" alt="Ubuntu" title="Ubuntu" width="48" height="48" />
     </td>
   </tr>
   <tr>
     <td align="center"><a href=https://github.com/JRosales04/employee-attrition-prediction.git>employee-attrition-prediction</a></td>
     <td>Employee attrition prediction model based on company statistics and employee attributes.</td>
     <td align="center">
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=python&theme=dark" alt="Python" title="Python" />
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=jupyter&theme=dark" alt="Jupyter" title="Jupyter" />
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=sklearn&theme=dark" alt="Scikit-learn" title="Scikit-learn" /><br>
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=numpy&theme=dark" alt="NumPy" title="NumPy" />
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=pandas&theme=dark" alt="Pandas" title="Pandas" />
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=matplotlib&theme=dark" alt="Matplotlib" title="Matplotlib" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=python&theme=dark" alt="Python" title="Python" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=jupyter&theme=dark" alt="Jupyter" title="Jupyter" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=sklearn&theme=dark" alt="Scikit-learn" title="Scikit-learn" width="48" height="48" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=numpy&theme=dark" alt="NumPy" title="NumPy" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=pandas&theme=dark" alt="Pandas" title="Pandas" width="48" height="48" style="margin-right:4px" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=matplotlib&theme=dark" alt="Matplotlib" title="Matplotlib" width="48" height="48" />
     </td>
   </tr>
 </table>
